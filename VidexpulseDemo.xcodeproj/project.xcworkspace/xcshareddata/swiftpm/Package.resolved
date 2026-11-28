@@ -1,0 +1,15 @@
+{
+  "originHash" : "4a83d1ab28839961a6e24fc58bef780c14611e691b3c9010a4b7a6606ea3d024",
+  "pins" : [
+    {
+      "identity" : "videxpulse-push-notification-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/muraliwebworld/videxpulse-push-notification-ios-sdk.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "a1488041d23baf38dee69bd32a0b5a9e9857a885"
+      }
+    }
+  ],
+  "version" : 3
+}
