@@ -7,14 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A45F4B030BB4CDA000CC034 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0A45F4AE30BB4AAD000CC034 /* GoogleService-Info.plist */; };
 		AA000101 /* VidexpulseDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000101 /* VidexpulseDemoApp.swift */; };
 		AA000102 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000102 /* AppDelegate.swift */; };
 		AA000103 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000103 /* ContentView.swift */; };
 		AA000104 /* DemoConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000104 /* DemoConfig.swift */; };
 		AA000201 /* VidexpulseSDK in Frameworks */ = {isa = PBXBuildFile; productRef = EE000101 /* VidexpulseSDK */; };
+		AA000202 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = EE000102 /* FirebaseMessaging */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0A45F4AE30BB4AAD000CC034 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		0A618BA730BB1A4700EDDCF2 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		BB000001 /* VidexpulseDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VidexpulseDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB000101 /* VidexpulseDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VidexpulseDemoApp.swift; sourceTree = "<group>"; };
@@ -31,6 +34,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA000201 /* VidexpulseSDK in Frameworks */,
+				AA000202 /* FirebaseMessaging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -49,6 +53,7 @@
 		DD000101 /* VidexpulseDemo */ = {
 			isa = PBXGroup;
 			children = (
+				0A45F4AE30BB4AAD000CC034 /* GoogleService-Info.plist */,
 				BB000101 /* VidexpulseDemoApp.swift */,
 				BB000102 /* AppDelegate.swift */,
 				BB000103 /* ContentView.swift */,
@@ -76,6 +81,7 @@
 			buildPhases = (
 				HH000101 /* Sources */,
 				CC000101 /* Frameworks */,
+				0A45F4AF30BB4CD1000CC034 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -84,6 +90,7 @@
 			name = VidexpulseDemo;
 			packageProductDependencies = (
 				EE000101 /* VidexpulseSDK */,
+				EE000102 /* FirebaseMessaging */,
 			);
 			productName = VidexpulseDemo;
 			productReference = BB000001 /* VidexpulseDemo.app */;
@@ -109,6 +116,7 @@
 			mainGroup = DD000001;
 			packageReferences = (
 				JJ000101 /* XCRemoteSwiftPackageReference "videxpulse-push-notification-ios-sdk" */,
+				JJ000102 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			productRefGroup = DD000102 /* Products */;
 			projectDirPath = "";
@@ -118,6 +126,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A45F4AF30BB4CD1000CC034 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A45F4B030BB4CDA000CC034 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		HH000101 /* Sources */ = {
@@ -227,11 +246,12 @@
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = VidexpulseDemo/VidexpulseDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = VidexpulseDemo/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.videxpulse.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -246,11 +266,12 @@
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = VidexpulseDemo/VidexpulseDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = VidexpulseDemo/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.videxpulse.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -291,6 +312,14 @@
 				kind = branch;
 			};
 		};
+		JJ000102 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -298,6 +327,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = JJ000101 /* XCRemoteSwiftPackageReference "videxpulse-push-notification-ios-sdk" */;
 			productName = VidexpulseSDK;
+		};
+		EE000102 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = JJ000102 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

@@ -5,3 +5,4 @@ DerivedData/
 build/
 Config.xcconfig
 GoogleService-Info.plist
+VidexpulseDemo/GoogleService-Info.plist
